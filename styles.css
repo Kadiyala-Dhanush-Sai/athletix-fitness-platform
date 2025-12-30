@@ -1,0 +1,332 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    height: 100%;
+    background-image: url(bg-athletix.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.navbar{
+    background-color: black;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.nav-img{
+    width: 30px;
+    box-shadow: 0 0px 5px white;
+}
+.navbar-nav{
+    gap: 30px;
+}
+.nav-button{
+    width: 84px;
+    background-color: #1f2933;
+    color:  #ffffff;
+    border-radius: 11px;
+}
+.nav-button:hover{
+    background-color: #111827;
+}
+.nav-link{
+    color: aliceblue;
+}
+.nav-link:hover{
+    transform: translateY(-2px);
+    font-size: 17px;
+    color: white;
+}
+.login-container{
+    height: 75%;
+    width: 28%;
+    margin-top: 7%;
+    margin-left: 2%;
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.45);
+    box-shadow: 0 8px 8px whitesmoke;
+}
+input{
+    width: 80%;
+    margin-top:10%;
+    padding-top: 10px;
+    text-align: center;
+    color: black;
+}
+.login-button{
+    margin-top: 10%;
+    margin-bottom: 10%;
+    width: 80%;
+    padding-top:10px;
+}
+.login-button:hover{
+    background-color: #1f2933;
+    color: antiquewhite;
+}
+a{
+    text-decoration: none;
+}
+
+
+.workout-categories{
+    display: flex;              
+    justify-content: center;    
+    gap: 15px;                  
+    margin: 30px 0;             
+    flex-wrap: wrap;
+}
+
+
+.category-btn{
+    padding: 10px 22px;         
+    border-radius: 20px;        
+    border: none;               
+    background-color: #1f2933;  
+    color: #ffffff;             
+    font-size: 15px;
+    cursor: pointer;            
+    transition: all 0.3s ease;  
+}
+.category-btn:hover{
+    background-color: #111827;
+    transform: translateY(-2px);
+}
+
+.category-btn.active{
+    background-color: #e63946; 
+    color: #ffffff;
+}
+.workout-section{
+    margin-top: 7%;
+}
+.workout-headding{
+    color: white;
+    text-align: center;
+    margin-top: 10%;
+}
+
+/* WORKOUT CARD GRID */
+.workout-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+    gap: 25px;
+    padding: 30px;
+}
+
+/* INDIVIDUAL CARD */
+.workout-card{
+    background: rgba(0,0,0,0.55);
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+/* IMAGE INSIDE CARD */
+.workout-card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* BUTTON */
+.workout-card button{
+    background-color: #e63946;
+    border: none;
+    padding: 8px 16px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* WATER TRACKER PAGE */
+
+.water-tracker{
+    margin-top: 120px;
+    text-align: center;
+    color: white;
+}
+
+.water-info{
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+/* GLASSES */
+.glasses{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.glass{
+    width: 40px;
+    height: 60px;
+    border: 2px solid #4cc9f0;
+    border-radius: 0 0 10px 10px;
+    cursor: pointer;
+}
+
+/* FILLED GLASS */
+.glass.filled{
+    background-color: #4cc9f0;
+}
+
+/* PROGRESS BAR */
+.progress-bar{
+    width: 60%;
+    height: 10px;
+    background-color: #1f2933;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.input-tracker{
+    padding: unset;
+}
+.progress-fill{
+    height: 100%;
+    width: 0%;
+    background-color: #4cc9f0;
+    transition: width 0.3s ease;
+}
+
+/* RESET BUTTON */
+#reset-btn{
+    padding: 8px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e63946;
+    color: white;
+    cursor: pointer;
+}
+
+.matter{
+    color: #ffffff;
+    height: 80%;
+    width: 40%;
+    margin-top: 10%;
+    text-align: left;
+    margin-left: 5%;
+}
+/* ===== WATER TRACKER ===== */
+
+.water-tracker{
+    margin-top: 120px;
+    text-align: center;
+    color: white;
+}
+
+.goal-box{
+    margin: 15px 0;
+    margin-top: -7%;
+}
+
+.goal-box input{
+    width: 60px;
+    text-align: center;
+}
+
+.glasses{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.glass{
+    width: 40px;
+    height: 60px;
+    border: 2px solid #4cc9f0;
+    border-radius: 0 0 10px 10px;
+    cursor: pointer;
+}
+
+.glass.filled{
+    background-color: #4cc9f0;
+}
+
+.progress-bar{
+    width: 60%;
+    height: 10px;
+    background: #1f2933;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill{
+    height: 100%;
+    width: 0%;
+    background-color: #4cc9f0;
+    transition: width 0.3s ease;
+}
+
+
+/* ============================= */
+/* HOME PAGE BUTTON STYLES */
+/* ============================= */
+
+.hero-buttons{
+    margin-top: 30px;          /* Space above buttons */
+    display: flex;             /* Buttons side by side */
+    gap: 20px;                 /* Space between buttons */
+}
+
+/* COMMON BUTTON STYLE */
+.btn{
+    padding: 12px 26px;        /* Button size */
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 12px;       /* Rounded corners */
+    text-decoration: none;     /* Remove underline */
+    transition: all 0.3s ease; /* Smooth hover animation */
+}
+
+/* PRIMARY BUTTON (MAIN ACTION) */
+.primary-btn{
+    background-color: #e63946; /* Athletix red */
+    color: white;
+}
+
+.primary-btn:hover{
+    background-color: #c92d3a;
+    transform: translateY(-3px); /* Lift effect */
+}
+
+/* SECONDARY BUTTON */
+.secondary-btn{
+    border: 2px solid #e63946;
+    color: #e63946;
+    background-color: transparent;
+}
+
+.secondary-btn:hover{
+    background-color: #e63946;
+    color: white;
+    transform: translateY(-3px);
+}
+.home-headding{
+    margin-bottom: 10%;
+}
+.custom-navbar{
+  background-color: rgba(0,0,0,0.45);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+

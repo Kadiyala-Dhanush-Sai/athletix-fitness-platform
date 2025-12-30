@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Athletix | Fitness Platform</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- CUSTOM NAVBAR WRAPPER -->
+<div class="custom-navbar">
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+
+      <a class="navbar-brand" href="home.html">
+        <img src="favicon.png" class="nav-img">
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="workout.html">Workouts</a>
+          <a class="nav-link" href="diet.html">Diet</a>
+          <a class="nav-link" href="protien_track.html">Protein Tracker</a>
+          <a class="nav-link" href="water_track.html">Water Tracker</a>
+          <a href="login.html"><button class="nav-button">Login</button></a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+</div>
+
+    <div class="workout-headding">
+        <h1>Workouts</h1>
+        <p>Choose Your Workouts Based On Your Goal And Fitness Level.</p>
+    </div>
+<div class="workout-section">
+    <section class="workout-categories">
+     <button class="category-btn active" data-category="all">All</button>
+    <button class="category-btn" data-category="chest">Chest</button>
+    <button class="category-btn" data-category="back">Back</button>
+    <button class="category-btn" data-category="legs">Legs</button>
+    <button class="category-btn" data-category="arms">Arms</button>
+    <button class="category-btn" data-category="core">Core</button>
+
+</section>
+</div>
+<div class="workout-card-section">
+    <!-- WORKOUT CARDS SECTION -->
+<section class="workout-grid">
+
+    <!-- Chest Workout -->
+    <div class="workout-card" data-category="chest">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW2MlP9nH9cVQ4EHrZ7bGUMojtGtvzVQ7Tjg&s" alt="Bench Press">
+        <h3>Bench Press</h3>
+        <p>Chest Workout</p>
+        <a href="https://www.youtube.com/watch?v=tfd3e2wNkJg"><button>Watch Video</button></a>
+    </div>
+    <div class="workout-card" data-category="chest">
+        <img src="https://www.shutterstock.com/shutterstock/videos/16516837/thumb/7.jpg?ip=x480" alt="Bench Press">
+        <h3>Push-Ups</h3>
+        <p>Chest Workout</p>
+        <a href="https://www.youtube.com/watch?v=gLsarcKlS6c"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="chest">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT17PBc1-aLTn6ppd6SpichjyKGI0CM-fxQdQ&s" alt="Bench Press">
+        <h3>Inclined Bench Press</h3>
+        <p>Chest Workout</p>
+        <a href="https://www.youtube.com/watch?v=hChjZQhX1Ls"><button>Watch Video</button></a>
+    </div>
+    <div class="workout-card" data-category="chest">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcdFXnWZzHNMJspVRu-_qtOZRW77ML0gOoQw&s" alt="Bench Press">
+        <h3>Cable flys</h3>
+        <p>Chest Workout</p>
+        <a href="https://www.youtube.com/watch?v=mLgYNdxj-Vw"><button>Watch Video</button></a>
+        
+    </div>
+
+     <!-- Back Workout -->
+    <div class="workout-card" data-category="back">
+        <img src="https://www.shutterstock.com/shutterstock/videos/33735817/thumb/1.jpg?ip=x480" alt="Pull Ups">
+        <h3>Pull Ups</h3>
+        <p>Back Workout</p>
+        <a href="https://www.youtube.com/watch?v=syS4M1G-rII"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="back">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1jI1rhLMVbemEhAEjoUI9aqqcY5hWLo4dA&s">
+        <h3>Latpull down</h3>
+        <p>Back Workout</p>
+        <a href="https://www.youtube.com/watch?v=0xvdPDQTrrc"><button>Watch Video</button></a>
+    </div>
+    <div class="workout-card" data-category="back">
+        <img src="https://www.shutterstock.com/shutterstock/videos/33735886/thumb/1.jpg">
+        <h3>Seated Cable rows</h3>
+        <p>Back Workout</p>
+        <a href="https://www.youtube.com/watch?v=CsROhQ1onAg"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="back">
+        <img src="https://www.shutterstock.com/shutterstock/videos/1016791645/thumb/1.jpg?ip=x480" alt="Pull Ups">
+        <h3>Deadlift</h3>
+        <p>Back Workout</p>
+        <a href="https://www.youtube.com/watch?v=XxWcirHIwVo"><button>Watch Video</button></a>
+    </div>
+    <div class="workout-card" data-category="back">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDilkQ5ZjV9s0VjPqAEA7jKE0t6NwG7Pnajg&s" alt="Pull Ups">
+        <h3>T-Bar rowing</h3>
+        <p>Back Workout</p>
+        <a href="https://www.youtube.com/watch?v=kBWAon7ItDw"><button>Watch Video</button></a>
+        
+    </div>
+
+     <!-- Legs Workout -->
+    <div class="workout-card" data-category="legs">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRquNHsdvsShK_G2PHfM0qkEC6NYF6UpRJq9A&s" alt="Squats">
+        <h3>Squats</h3>
+        <p>Leg Workout</p>
+        <a href="https://www.youtube.com/watch?v=gcNh17Ckjgg"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="legs">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9J0gZPjESKPGRlcMlMu4hvzsIngqOP3aROQ&s" alt="Squats">
+        <h3>Leg press</h3>
+        <p>Leg Workout</p>
+        <a href="https://www.youtube.com/watch?v=Xg9B6pqHUQE"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="legs">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR30L4P8x9BYlCDusApioEW5jTKVNLSYadkag&s" alt="Squats">
+        <h3>Calf raises</h3>
+        <p>Leg Workout</p>
+        <a href="https://www.youtube.com/watch?v=MuD58rqj8SE"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="legs">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9uAT7Y8WYacBwHCMftRAI_9fb5IL2aoQqYQ&s" alt="Squats">
+        <h3>Bulgarian Split Squats</h3>
+        <p>Leg Workout</p>
+        <a href="https://www.youtube.com/watch?v=SkNsa3eBwLA"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="legs">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeLnvwAAFIG3uC66defxrxIVSrAk7oV6h7qQ&s" alt="Squats">
+        <h3>Leg Curl</h3>
+        <p>Leg Workout</p>
+        <a href="https://www.youtube.com/watch?v=swZQC689o9U"><button>Watch Video</button></a>
+        
+    </div>
+     <!-- Arms Workout -->
+    <div class="workout-card" data-category="arms">
+        <img src="https://www.shutterstock.com/shutterstock/videos/1016912113/thumb/1.jpg?ip=x480" alt="arms">
+        <h3>Bicep curling</h3>
+        <p>Arms Workout</p>
+        <a href="https://www.youtube.com/watch?v=20ibpB635Rw"><button>Watch Video</button></a>
+    </div>
+    <div class="workout-card" data-category="arms">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2JrEmRDrtzv4CeYKtwgnfg1IgTvVmXqjriA&s" alt="arms">
+        <h3>Hammer Curls</h3>
+        <p>Arms Workout</p>
+        <a href="https://www.youtube.com/watch?v=20ibpB635Rw"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="arms">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShja2vkxN7Ccm-psz4mfx5mdEqXVRSomD8gw&s" alt="arms">
+        <h3>Tricep Pushdowns</h3>
+        <p>Arms Workout</p>
+        <a href="https://www.youtube.com/watch?v=tmgfpdpQ5sk"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="arms">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwHJO7vJwVnCPI3NigIFRC4t0Kx9ZiDJ0N8g&s" alt="arms">
+        <h3>Overhead Tricep Extension</h3>
+        <p>Arms Workout</p>
+        <a href="https://www.youtube.com/watch?v=tmgfpdpQ5sk"><button>Watch Video</button></a>
+    </div>
+    <div class="workout-card" data-category="arms">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV05XfRZ3d--FnDcaNcb98ULZj32jh-s0j8w&s" alt="arms">
+        <h3>Skull Crushers</h3>
+        <p>Arms Workout</p>
+        <a href="https://www.youtube.com/watch?v=tmgfpdpQ5sk"><button>Watch Video</button></a>
+    </div>
+    <div class="workout-card" data-category="arms">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjxJbtsUNCn91tB8-8XyxDQ5I4EvcMO7lsBA&s">
+        <h3>Lateral Raises</h3>
+        <p>Arms Workout</p>
+        <a href="https://www.youtube.com/watch?v=ozpcrgmwyto"><button>Watch Video</button></a>
+        
+    </div>
+     <!-- Core Workout -->
+    <div class="workout-card" data-category="core">
+        <img src="https://www.shutterstock.com/shutterstock/videos/1098699531/thumb/1.jpg?ip=x480" alt="core">
+        <h3>Plank</h3>
+        <p>Core Workout</p>
+        <a href="https://www.youtube.com/watch?v=Y0nXmTZ1Ibs"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="core">
+        <img src="https://www.shutterstock.com/shutterstock/videos/1011085139/thumb/1.jpg?ip=x480" alt="core">
+        <h3>Hanging Leg Raises</h3>
+        <p>Core Workout</p>
+        <a href="https://www.youtube.com/watch?v=Pr1ieGZ5atk"><button>Watch Video</button></a>
+        
+    </div>
+    <div class="workout-card" data-category="core">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNYyHBaCO392o1yztmo9sryM34yrsxBVyMag&s" alt="core">
+        <h3>Dragon Flags</h3>
+        <p>Core Workout</p>
+        <a href="https://www.youtube.com/watch?v=4aXeGl5Oraw"><button>Watch Video</button></a>
+        
+    </div>
+
+</section>
+
+</div>
+
+
+
+
+    <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
